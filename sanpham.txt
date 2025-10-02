@@ -1,0 +1,8 @@
+SP01,Iphone 15 Pro,32990000,Apple,Điện thoại cao cấp mới nhất
+SP02,Galaxy S24 Ultra,29990000,Samsung,Điện thoại flagship màn hình lớn
+SP03,Xiaomi Redmi Note 13,7990000,Xiaomi,Điện thoại tầm trung pin trâu
+SP04,Macbook Air M2,28990000,Apple,Laptop mỏng nhẹ hiệu năng cao
+SP05,Dell XPS 13,26990000,Dell,Laptop văn phòng sang trọng
+SP06,Onion,100000.0,Onionn,Hah
+SP07,hah,1000.0,asd,ad
+SP08,Asadsa,1.0,qwe,qwe
